@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.marcoshernandez.work",
+      "sha256_cert_fingerprints": [
+        "BE:0E:BD:B0:2D:16:BB:21:13:66:F4:23:8B:EA:F2:CB:87:18:5B:32:EE:5C:30:D9:C7:9F:A7:70:56:BE:74:43"
+      ]
+    }
+  }
+]
